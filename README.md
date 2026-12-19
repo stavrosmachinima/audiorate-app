@@ -24,6 +24,8 @@ Each sample set is randomized — Model A does not always correspond to the same
 
 Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE): free for noncommercial use; commercial use needs written permission from the author.
 
+Text and data mining rights, including for training AI models, are reserved under Article 4(3) of Directive (EU) 2019/790. Commercial AI training needs written permission.
+
 ## Audio samples
 
 The audio samples are **not included** in this repository (they contain third-party voice lines and voice-cloned audio that cannot be redistributed). Place your own mp3s in the directory set by the `AUDIO_DIR` environment variable (default `data/audio`, which Docker mounts as `./data`), laid out as referenced in `audiorate/data/samples.json`, e.g. `ground_truth/<name>.mp3` and `<model>/<name>_<model>.mp3`. The app serves them at `/audio/<path>`.
