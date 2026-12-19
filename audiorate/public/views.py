@@ -1,10 +1,19 @@
 # -*- coding: utf-8 -*-
 """Public section, including homepage and signup."""
+import os
 import random
 
 from flask import Blueprint
 from flask import current_app as app
-from flask import flash, redirect, render_template, request, session, url_for
+from flask import (
+    flash,
+    redirect,
+    render_template,
+    request,
+    send_from_directory,
+    session,
+    url_for,
+)
 
 from audiorate.extensions import db
 from audiorate.public.forms import RatingForm
@@ -37,6 +46,14 @@ def home():
         form=form,
         audio_samples=AUDIO_SAMPLES,
         position_to_model_by_sample=position_to_model_by_sample,
+    )
+
+
+@blueprint.route("/audio/<path:filename>", methods=["GET"])
+def audio(filename):
+    """Serve a survey sample from the configured AUDIO_DIR."""
+    return send_from_directory(
+        os.path.abspath(app.config.get("AUDIO_DIR", "data/audio")), filename
     )
 
 

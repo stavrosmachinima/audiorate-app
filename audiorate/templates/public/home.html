@@ -25,7 +25,7 @@
           </div>
           <div class="card-body">
             <audio controls class="w-100 mb-3">
-              <source src="{{ url_for('static', filename='audio/' + audio_samples[sample_set]['ground_truth']) }}"
+              <source src="{{ url_for('public.audio', filename=audio_samples[sample_set]['ground_truth']) }}"
                 type="audio/mpeg" />
               Your browser does not support the audio element.
             </audio>
@@ -49,7 +49,7 @@
           <div class="card-body">
             <audio controls class="w-100 mb-3">
               <source
-                src="{{ url_for('static', filename='audio/' + audio_samples[sample_set]['models'][position_to_model_by_sample[sample_set][position]|string]) }}"
+                src="{{ url_for('public.audio', filename=audio_samples[sample_set]['models'][position_to_model_by_sample[sample_set][position]|string]) }}"
                 type="audio/mpeg" />
               Your browser does not support the audio element.
             </audio>

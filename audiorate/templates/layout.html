@@ -24,7 +24,7 @@
 
   <link rel="stylesheet" type="text/css"
     href="{{ static_url_for('static', filename='build/main_css.bundle.css', v=config.VERSION) }}" />
-  <link rel="preload" href="{{ url_for('static', filename='audio/ground_truth/GLaDOS_gladosbattle_xfer04.mp3') }}"
+  <link rel="preload" href="{{ url_for('public.audio', filename='ground_truth/GLaDOS_gladosbattle_xfer04.mp3') }}"
     as="fetch" type="audio/mpeg" crossorigin>
   {% block css %}{% endblock %}
 </head>

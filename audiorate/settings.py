@@ -24,3 +24,5 @@ CACHE_TYPE = (
 )
 SQLALCHEMY_TRACK_MODIFICATIONS = False
 LOG_LEVEL = env.str("LOG_LEVEL", default="INFO")
+# Directory with the survey mp3s (not in the repo); relative paths resolve from the working directory.
+AUDIO_DIR = env.str("AUDIO_DIR", default="data/audio")

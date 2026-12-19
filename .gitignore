@@ -60,3 +60,7 @@ data/*
 *.log
 
 migrations/*
+
+# Survey audio (copyrighted voice lines; supply your own in AUDIO_DIR)
+/audiorate/static/audio/
+*.mp3

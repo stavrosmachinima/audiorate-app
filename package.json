@@ -21,7 +21,7 @@
     "url": "git+https://github.com/stavrosmachinima/audiorate.git"
   },
   "author": "Stevy Koko",
-  "license": "MIT",
+  "license": "SEE LICENSE IN LICENSE",
   "engines": {
     "node": ">=20"
   },

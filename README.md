@@ -20,6 +20,14 @@ Each sample set is randomized — Model A does not always correspond to the same
   No technical expertise is needed. Your instinctive, honest reactions are most valuable.
 </details>
 
+## License
+
+Source-available under the [PolyForm Noncommercial License 1.0.0](LICENSE): free for noncommercial use; commercial use needs written permission from the author.
+
+## Audio samples
+
+The audio samples are **not included** in this repository (they contain third-party voice lines and voice-cloned audio that cannot be redistributed). Place your own mp3s in the directory set by the `AUDIO_DIR` environment variable (default `data/audio`, which Docker mounts as `./data`), laid out as referenced in `audiorate/data/samples.json`, e.g. `ground_truth/<name>.mp3` and `<model>/<name>_<model>.mp3`. The app serves them at `/audio/<path>`.
+
 ## Docker Quickstart
 
 This app can be run completely using `Docker` and `docker compose`. **Using Docker is recommended, as it guarantees the application is run using compatible versions of Python and Node**.
